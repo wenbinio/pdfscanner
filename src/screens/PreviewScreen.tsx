@@ -65,7 +65,7 @@ export default function PreviewScreen({ navigation, route }: Props) {
       return;
     }
     try {
-      await sharePdf(pdfPath, pdfName.trim() || pdfName);
+      await sharePdf(pdfPath, pdfName.trim() || generatePdfFileName());
     } catch (err) {
       Alert.alert('Share Failed', 'Unable to share the document.');
     }
